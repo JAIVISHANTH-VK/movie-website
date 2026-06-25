@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Cine Info</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h1 class="logo">Cine Info</h1>
+
+        <div class="nav-right">
+
+            <input type="text"
+            id="search"
+            placeholder="Search movies">
+
+            <button id="favoriteIcon"
+            onclick="toggleFavorites()">
+
+                ❤️
+
+            </button>
+
+        </div>
+
+    </nav>
+
+    <div class="banner">
+
+        <div class="overlay">
+
+            <h1>Unlimited Indian Movies</h1>
+
+            <p>
+            Watch Trending Tamil, Hindi and Telugu Movies
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="favorites-popup"
+    id="favoritesPopup">
+
+        <h2>Your Favorites</h2>
+
+        <div id="favoriteList"></div>
+
+    </div>
+
+    <div class="content">
+
+        <h2>Trending Movies</h2>
+
+        <div class="movies-row"
+        id="movies"></div>
+
+        <h2>Action Movies</h2>
+
+        <div class="movies-row"
+        id="action"></div>
+
+        <h2>Comedy Movies</h2>
+
+        <div class="movies-row"
+        id="comedy"></div>
+
+        <h2>Horror Movies</h2>
+
+        <div class="movies-row"
+        id="horror"></div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
